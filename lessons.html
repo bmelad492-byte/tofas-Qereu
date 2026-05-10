@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lessons | Bishoy Milad</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+<base target="_blank">
+</head>
+<body class="lessons-pg">
+
+  <nav id="mainNav">
+    <a href="index.html" class="nav-brand"><span class="b-bracket">{</span>BM<span class="b-bracket">}</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nl">Home</a></li>
+      <li><a href="lessons.html" class="nl active">Lessons</a></li>
+      <li><a href="practice.html" class="nl">Lab</a></li>
+    </ul>
+    <div class="nav-status"><span class="status-dot"></span> Online</div>
+  </nav>
+
+  <div class="pg-header">
+    <div class="sec-label">// Course Material</div>
+    <h1 class="pg-title">All Lessons</h1>
+    <p class="pg-sub">Click any lesson card to expand it. Based on the actual course notebook.</p>
+  </div>
+
+  <!-- TAB BAR -->
+  <div class="tab-bar">
+    <button class="tab active" data-tab="html">🏗️ HTML</button>
+    <button class="tab" data-tab="css">🎨 CSS</button>
+    <button class="tab" data-tab="js">⚡ JavaScript</button>
+  </div>
+
+  <!-- ═══════════════ HTML TAB ═══════════════ -->
+  <div class="lessons-wrap" id="tab-html">
+
+    <!-- Lesson: Web Concepts -->
+    <div class="lesson-card" id="html">
+      <div class="lc-header">
+        <div class="lc-meta"><span class="lc-num">01</span><span class="lc-tag t-html">HTML</span><span class="lc-chapter">Ch. 18</span></div>
+        <h3>Web Concepts &amp; How Pages Work</h3>
+        <span class="lc-toggle">+</span>
+      </div>
+      <div class="lc-body">
+        <div class="concept-intro">
+          <p>To build a website, we need <strong>three elements</strong> working together — think of them as the <em>human body</em>:</p>
+        </div>
+
+        <div class="analogy-grid">
+          <div class="analogy-box html-box">
+            <div class="an-icon">🦴</div>
+            <h4>HTML</h4>
+            <p>The <strong>skeleton</strong> — defines structure, headings, paragraphs, and images.</p>
+            <code>HyperText Markup Language</code>
+          </div>
+          <div class="analogy-box css-box">
+            <div class="an-icon">👗</div>
+            <h4>CSS</h4>
+            <p>The <strong>clothes &amp; appearance</strong> — colors, design, fonts, layout.</p>
+            <code>Cascading Style Sheets</code>
+          </div>
+          <div class="analogy-box js-box">
+            <div class="an-icon">💪</div>
+            <h4>JavaScript</h4>
+            <p>The <strong>muscles</strong> — provides interaction, movement, and logic.</p>
+            <code>JS</code>
+          </div>
+        </div>
+
+        <a href="practice.html" class="lc-practice-btn">Try in Lab →</a>
+      </div>
+    </div>
+
+    <!-- Lesson: HTML Structure -->
+    <div class="lesson-card">
+      <div class="lc-header">
+        <div class="lc-meta"><span class="lc-num">02</span><span class="lc-tag t-html">HTML</span><span class="lc-chapter">Ch. 18</span></div>
+        <h3>HTML Tags &amp; Structure</h3>
+        <span class="lc-toggle">+</span>
+      </div>
+      <div class="lc-body">
+        <div class="concept-intro">
+          <p>HTML is <strong>not</strong> a programming language — it's a <em>markup language</em> that uses <strong>tags</strong> to describe content. Each tag has a start and an end.</p>
+        </div>
+
+        <div class="visual-tag">
+          <span class="vt-open">&lt;tagname&gt;</span>
+          <span class="vt-content">content here</span>
+          <span class="vt-close">&lt;/tagname&gt;</span>
+        </div>
+
+        <div class="concept-block">
+          <h4>📄 The HTML Boilerplate</h4>
+          <p>Every HTML page follows this structure — think of it as the blueprint:</p>
+        </div>
+
+        <div class="code-block">
+          <div class="cb-bar"><span class="cb-dot r"></span><span class="cb-dot y"></span><span class="cb-dot g"></span><span class="cb-name">index.html</span></div>
+          <pre><code><span class="t-tag">&lt;!DOCTYPE html&gt;</span>
+<span class="t-tag">&lt;html</span> <span class="t-attr">lang</span>=<span class="t-str">"en"</span><span class="t-tag">&gt;</span>
+  <span class="t-tag">&lt;head&gt;</span>
+    <span class="t-tag">&lt;meta</span> <span class="t-attr">charset</span>=<span class="t-str">"UTF-8"</span><span class="t-tag">/&gt;</span>
+    <span class="t-tag">&lt;title&gt;</span>My Page<span class="t-tag">&lt;/title&gt;</span>
+  <span class="t-tag">&lt;/head&gt;</span>
+  <span class="t-tag">&lt;body&gt;</span>
+    <span class="t-tag">&lt;h1&gt;</span>Hello, World!<span class="t-tag">&lt;/h1&gt;</span>
+  <span class="t-tag">&lt;/body&gt;</span>
+<span class="t-tag">&lt;/html&gt;</span></code></pre>
+        </div>
+
+        <div class="breakdown-list">
+          <div class="bk-row"><code>&lt;!DOCTYPE html&gt;</code><span>Tells the browser: "This is HTML5"</span></div>
+          <div class="bk-row"><code>&lt;html&gt;</code><span>The root — wraps everything</span></div>
+          <div class="bk-row"><code>&lt;head&gt;</code><span>Metadata — invisible to the user</span></div>
+          <div class="bk-row"><code>&lt;title&gt;</code><span>Text shown in the browser tab</span></div>
+          <div class="bk-row"><code>&lt;body&gt;</code><span>Everything the user actually sees</span></div>
+        </div>
+
+        <a href="practice.html" class="lc-practice-btn">Try in Lab →</a>
+      </div>
+    </div>
+
+    <!-- Lesson: Text Formatting -->
+    <div class="lesson-card">
+      <div class="lc-header">
+        <div class="lc-meta"><span class="lc-num">03</span><span class="lc-tag t-html">HTML</span><span class="lc-chapter">Ch. 18</span></div>
+        <h3>Headings, Paragraphs &amp; Line Breaks</h3>
+        <span class="lc-toggle">+</span>
+      </div>
+      <div class="lc-body">
+        <div class="concept-intro">
+          <p>HTML gives us <strong>6 heading levels</strong> (h1–h6), paragraph tags, and special tags for formatting. The bigger the number, the smaller the heading.</p>
+        </div>
+
+        <div class="heading-demo">
+          <div class="hd-row"><code>&lt;h1&gt;</code><div class="hd-preview hd1">Main Title</div></div>
+          <div class="hd-row"><code>&lt;h2&gt;</code><div class="hd-preview hd2">Section Title</div></div>
+          <div class="hd-row"><code>&lt;h3&gt;</code><div class="hd-preview hd3">Sub-section</div></div>
+          <div class="hd-row"><code>&lt;h6&gt;</code><div class="hd-preview hd6">Tiny Heading</div></div>
+        </div>
+
+        <div class="code-block">
+          <div class="cb-bar"><span class="cb-dot r"></span><span class="cb-dot y"></span><span class="cb-dot g"></span><span class="cb-name">text.html</span></div>
+          <pre><code><span class="t-tag">&lt;p&gt;</span>A regular paragraph of text.<span class="t-tag">&lt;/p&gt;</span>
+<span class="t-tag">&lt;strong&gt;</span>Bold text<span class="t-tag">&lt;/strong&gt;</span>
+<span class="t-tag">&lt;em&gt;</span>Italic text<span class="t-tag">&lt;/em&gt;</span>
+<span class="t-tag">&lt;br&gt;</span>  <span class="t-comment">← Line break (no closing tag!)</span>
+<span class="t-tag">&lt;hr&gt;</span>  <span class="t-comment">← Horizontal line</span></code></pre>
+        </div>
+
+        <div class="callout warn-callout">
+          <span>⚠️</span> The browser ignores <strong>Enter</strong> key presses in code. To force a new line, you must use <code>&lt;br&gt;</code>.
+        </div>
+
+        <a href="practice.html" class="lc-practice-btn">Try in Lab →</a>
+      </div>
+    </div>
+
+    <!-- Lesson: Lists -->
+    <div class="lesson-card">
+      <div class="lc-header">
+        <div class="lc-meta"><span class="lc-num">04</span><span class="lc-tag t-html">HTML</span><span class="lc-chapter">Ch. 18</span></div>
+        <h3>Lists — ul, ol &amp; li</h3>
+        <span class="lc-toggle">+</span>
+      </div>
+      <div class="lc-body">
+        <div class="concept-intro">
+          <p>Lists organize data into points. There are two main types — use <strong>ul</strong> when order doesn't matter, and <strong>ol</strong> when sequence is important.</p>
+        </div>
+
+        <div class="list-compare">
+          <div class="list-box">
+            <div class="lb-title">🔵 Unordered List (ul)</div>
+            <div class="code-block" style="margin:0">
+              <div class="cb-bar"><span class="cb-dot r"></span><span class="cb-dot y"></span><span class="cb-dot g"></span></div>
+              <pre><code><span class="t-tag">&lt;ul&gt;</span>
+  <span class="t-tag">&lt;li&gt;</span>Apple<span class="t-tag">&lt;/li&gt;</span>
+  <span class="t-tag">&lt;li&gt;</span>Banana<span class="t-tag">&lt;/li&gt;</span>
+<span class="t-tag">&lt;/ul&gt;</span></code></pre>
+            </div>
+            <div class="lb-result">• Apple<br>• Banana</div>
+          </div>
+          <div class="list-box">
+            <div class="lb-title">🟡 Ordered List (ol)</div>
+            <div class="code-block" style="margin:0">
+              <div class="cb-bar"><span class="cb-dot r"></span><span class="cb-dot y"></span><span class="cb-dot g"></span></div>
+              <pre><code><span class="t-tag">&lt;ol&gt;</span>
+  <span class="t-tag">&lt;li&gt;</span>Step One<span class="t-tag">&lt;/li&gt;</span>
+  <span class="t-tag">&lt;li&gt;</span>Step Two<span class="t-tag">&lt;/li&gt;</span>
+<span class="t-tag">&lt;/ol&gt;</span></code></pre>
+            </div>
+            <div class="lb-result">1. Step One<br>2. Step Two</div>
+          </div>
+        </div>
+
+        <a href="practice.html" class="lc-practice-btn">Try in Lab →</a>
+      </div>
+    </div>
+
+    <!-- Lesson: Images & Comments -->
+    <div class="lesson-card">
+      <div class="lc-header">
+        <div class="lc-meta"><span class="lc-num">05</span><span class="lc-tag t-html">HTML</span><span class="lc-chapter">Ch. 18</span></div>
+        <h3>Images &amp; Comments</h3>
+        <span class="lc-toggle">+</span>
+      </div>
+      <div class="lc-body">
+        <div class="concept-intro">
+          <p>Images use the <code>&lt;img&gt;</code> tag — a <strong>self-closing</strong> tag (no closing tag needed). Comments are invisible to users but helpful for developers.</p>
+        </div>
+
+        <div class="code-block">
+          <div class="cb-bar"><span class="cb-dot r"></span><span class="cb-dot y"></span><span class="cb-dot g"></span><span class="cb-name">images.html</span></div>
+          <pre><code><span class="t-comment">&lt;!-- src = where is the image --&gt;</span>
+<span class="t-comment">&lt;!-- alt = text if image fails --&gt;</span>
+<span class="t-tag">&lt;img</span> <span class="t-attr">src</span>=<span class="t-str">"photo.jpg"</span> <span class="t-attr">alt</span>=<span class="t-str">"A photo"</span><span class="t-tag">&gt;</span>
+
+<span class="t-comment">&lt;!-- This is a comment — hidden from users --&gt;</span></code></pre>
+        </div>
+
+        <div class="breakdown-list">
+          <div class="bk-row"><code>src</code><span>Short for "Source" — the path or URL of the image</span></div>
+          <div class="bk-row"><code>alt</code><span>Short for "Alternative text" — shown when image fails to load</span></div>
+        </div>
+
+        <a href="practice.html" class="lc-practice-btn">Try in Lab →</a>
+      </div>
+    </div>
+
+  </div><!-- end html tab -->
+
+  <!-- ═══════════════ CSS TAB ═══════════════ -->
+  <div class="lessons-wrap hidden" id="tab-css">
+
+    <div class="lesson-card">
+      <div class="lc-header">
+        <div class="lc-meta"><span class="lc-num">01</span><span class="lc-tag t-css">CSS</span><span class="lc-chapter">Ch. 19</span></div>
+        <h3>What is CSS? Structure &amp; Purpose</h3>
+        <span class="lc-toggle">+</span>
+      </div>
+      <div class="lc-body">
+        <div class="concept-intro">
+          <p><strong>CSS</strong> = Cascading Style Sheets. It's used <em>alongside</em> HTML to give pages a beautiful, elegant, and responsive appearance. Think of HTML as the skeleton — CSS is the clothes.</p>
+        </div>
+
+        <div class="css-anatomy">
+          <div class="ca-selector">h1</div>
+          <div class="ca-brace">{</div>
+          <div class="ca-rule">
+            <span class="ca-prop">color</span>
+            <span class="ca-colon">:</span>
+            <span class="ca-val">red</span>
+            <span class="ca-semi">;</span>
+          </div>
+          <div class="ca-brace">}</div>
+          <div class="ca-labels">
+            <span>Selector</span>
+            <span style="margin-left:2rem">Property</span>
+            <span style="margin-left:2.5rem">Value</span>
+          </div>
+        </div>
+
+        <div class="callout info-callout">
+          <span>💡</span> In CSS, the colon <code>:</code> works like an equals sign — it assigns a value to a property.
+        </div>
+
+        <a href="practice.html" class="lc-practice-btn">Try in Lab →</a>
+      </div>
+    </div>
+
+    <div class="lesson-card">
+      <div class="lc-header">
+        <div class="lc-meta"><span class="lc-num">02</span><span class="lc-tag t-css">CSS</span><span class="lc-chapter">Ch. 19</span></div>
+        <h3>Colors — Text &amp; Background</h3>
+        <span class="lc-toggle">+</span>
+      </div>
+      <div class="lc-body">
+        <div class="concept-intro">
+          <p>CSS lets us change <strong>text color</strong> with <code>color</code> and <strong>background color</strong> with <code>background-color</code>.</p>
+        </div>
+
+        <div class="code-block">
+          <div class="cb-bar"><span class="cb-dot r"></span><span class="cb-dot y"></span><span class="cb-dot g"></span><span class="cb-name">style.css</span></div>
+          <pre><code><span class="t-sel">h1</span> {
+  <span class="t-prop">color</span>: <span class="t-val">red</span>;           <span class="t-comment">/* text color */</span>
+  <span class="t-prop">background-color</span>: <span class="t-val">yellow</span>;  <span class="t-comment">/* bg color */</span>
+}</code></pre>
+        </div>
+
+        <div class="color-swatches">
+          <div class="swatch" style="background:#e74c3c"><span>red</span></div>
+          <div class="swatch" style="background:#3498db"><span>blue</span></div>
+          <div class="swatch" style="background:#2ecc71"><span>green</span></div>
+          <div class="swatch" style="background:#f39c12"><span>orange</span></div>
+          <div class="swatch" style="background:#9b59b6"><span>purple</span></div>
+          <div class="swatch" style="background:#1abc9c"><span>teal</span></div>
+        </div>
+
+        <a href="practice.html" class="lc-practice-btn">Try in Lab →</a>
+      </div>
+    </div>
+
+    <div class="lesson-card">
+      <div class="lc-header">
+        <div class="lc-meta"><span class="lc-num">03</span><span class="lc-tag t-css">CSS</span><span class="lc-chapter">Ch. 19</span></div>
+        <h3>Font Size &amp; Font Weight</h3>
+        <span class="lc-toggle">+</span>
+      </div>
+      <div class="lc-body">
+        <div class="concept-intro">
+          <p>Adjusting text size and thickness creates a <strong>visual hierarchy</strong> — guiding the reader's eye to what's most important.</p>
+        </div>
+
+        <div class="code-block">
+          <div class="cb-bar"><span class="cb-dot r"></span><span class="cb-dot y"></span><span class="cb-dot g"></span><span class="cb-name">style.css</span></div>
+          <pre><code><span class="t-sel">h1</span> {
+  <span class="t-prop">font-size</span>: <span class="t-val">32px</span>;    <span class="t-comment">/* px = pixels */</span>
+  <span class="t-prop">font-weight</span>: <span class="t-val">bold</span>;  <span class="t-comment">/* or: 100–900 */</span>
+}
+
+<span class="t-sel">p</span> {
+  <span class="t-prop">font-size</span>: <span class="t-val">16px</span>;
+  <span class="t-prop">font-weight</span>: <span class="t-val">normal</span>;  <span class="t-comment">/* default */</span>
+}</code></pre>
+        </div>
+
+        <div class="font-demo">
+          <div class="fd-row" style="font-size:2rem;font-weight:900">font-weight: 900</div>
+          <div class="fd-row" style="font-size:1.5rem;font-weight:700">font-weight: 700 bold</div>
+          <div class="fd-row" style="font-size:1.2rem;font-weight:400">font-weight: 400 normal</div>
+          <div class="fd-row" style="font-size:1rem;font-weight:300">font-weight: 300 light</div>
+        </div>
+
+        <a href="practice.html" class="lc-practice-btn">Try in Lab →</a>
+      </div>
+    </div>
+
+    <div class="lesson-card">
+      <div class="lc-header">
+        <div class="lc-meta"><span class="lc-num">04</span><span class="lc-tag t-css">CSS</span><span class="lc-chapter">Ch. 19</span></div>
+        <h3>Classes &amp; CSS Comments</h3>
+        <span class="lc-toggle">+</span>
+      </div>
+      <div class="lc-body">
+        <div class="concept-intro">
+          <p><strong>Classes</strong> let you target <em>specific</em> elements without affecting all elements of the same tag. Without classes, styling <code>p</code> changes ALL paragraphs.</p>
+        </div>
+
+        <div class="code-block">
+          <div class="cb-bar"><span class="cb-dot r"></span><span class="cb-dot y"></span><span class="cb-dot g"></span><span class="cb-name">style.css</span></div>
+          <pre><code><span class="t-comment">/* This is a CSS comment */</span>
+<span class="t-sel">.highlight</span> {
+  <span class="t-prop">color</span>: <span class="t-val">orange</span>;
+  <span class="t-prop">font-weight</span>: <span class="t-val">bold</span>;
+}</code></pre>
+        </div>
+
+        <div class="code-block">
+          <div class="cb-bar"><span class="cb-dot r"></span><span class="cb-dot y"></span><span class="cb-dot g"></span><span class="cb-name">index.html</span></div>
+          <pre><code><span class="t-tag">&lt;p&gt;</span>Normal paragraph<span class="t-tag">&lt;/p&gt;</span>
+<span class="t-tag">&lt;p</span> <span class="t-attr">class</span>=<span class="t-str">"highlight"</span><span class="t-tag">&gt;</span>This one is styled!<span class="t-tag">&lt;/p&gt;</span></code></pre>
+        </div>
+
+        <div class="comment-compare">
+          <div class="cc-row"><span class="cc-lang">HTML</span><code>&lt;!-- comment --&gt;</code></div>
+          <div class="cc-row"><span class="cc-lang">CSS</span><code>/* comment */</code></div>
+          <div class="cc-row"><span class="cc-lang">JavaScript</span><code>// comment</code></div>
+        </div>
+
+        <a href="practice.html" class="lc-practice-btn">Try in Lab →</a>
+      </div>
+    </div>
+
+  </div><!-- end css tab -->
+
+  <!-- ═══════════════ JS TAB ═══════════════ -->
+  <div class="lessons-wrap hidden" id="tab-js">
+
+    <div class="lesson-card" id="js">
+      <div class="lc-header">
+        <div class="lc-meta"><span class="lc-num">01</span><span class="lc-tag t-js">JS</span><span class="lc-chapter">Ch. 21</span></div>
+        <h3>Conditions — Decision Making</h3>
+        <span class="lc-toggle">+</span>
+      </div>
+      <div class="lc-body">
+        <div class="concept-intro">
+          <p>Conditional statements are the <strong>thinking brain</strong> of the program. They evaluate data and automatically choose which commands to execute.</p>
+        </div>
+
+        <div class="decision-flow">
+          <div class="df-box df-if">if</div>
+          <div class="df-arrow">→</div>
+          <div class="df-box df-elif">else if</div>
+          <div class="df-arrow">→</div>
+          <div class="df-box df-else">else</div>
+        </div>
+
+        <div class="code-block">
+          <div class="cb-bar"><span class="cb-dot r"></span><span class="cb-dot y"></span><span class="cb-dot g"></span><span class="cb-name">main.js</span></div>
+          <pre><code><span class="t-kw">let</span> temperature = <span class="t-num">25</span>;
+
+<span class="t-kw">if</span> (temperature >= <span class="t-num">35</span>) {
+  console.<span class="t-fn">log</span>(<span class="t-str">"Extremely hot!"</span>);
+} <span class="t-kw">else if</span> (temperature >= <span class="t-num">20</span>) {
+  console.<span class="t-fn">log</span>(<span class="t-str">"Nicely warm."</span>);  <span class="t-comment">// ← runs</span>
+} <span class="t-kw">else</span> {
+  console.<span class="t-fn">log</span>(<span class="t-str">"Getting cold."</span>);
+}</code></pre>
+        </div>
+
+        <div class="ops-grid">
+          <div class="op-row"><code>A == B</code><span>is equal to</span></div>
+          <div class="op-row"><code>A != B</code><span>is NOT equal to</span></div>
+          <div class="op-row"><code>A &gt; B</code><span>is greater than</span></div>
+          <div class="op-row"><code>A &lt; B</code><span>is less than</span></div>
+          <div class="op-row"><code>A &gt;= B</code><span>greater than or equal to</span></div>
+          <div class="op-row"><code>A &lt;= B</code><span>less than or equal to</span></div>
+        </div>
+
+        <a href="practice.html" class="lc-practice-btn">Try in Lab →</a>
+      </div>
+    </div>
+
+    <div class="lesson-card">
+      <div class="lc-header">
+        <div class="lc-meta"><span class="lc-num">02</span><span class="lc-tag t-js">JS</span><span class="lc-chapter">Ch. 22</span></div>
+        <h3>Loops — Automating Repetition</h3>
+        <span class="lc-toggle">+</span>
+      </div>
+      <div class="lc-body">
+        <div class="concept-intro">
+          <p>A <strong>for loop</strong> commands the program to execute code a <em>precise number of times</em> — reducing manual work and making code powerful.</p>
+        </div>
+
+        <div class="loop-anatomy">
+          <div class="la-label">for (</div>
+          <div class="la-part la-init">let i = 1</div>
+          <div class="la-sep">;</div>
+          <div class="la-part la-cond">i &lt;= 3</div>
+          <div class="la-sep">;</div>
+          <div class="la-part la-update">i++</div>
+          <div class="la-label">) { }</div>
+          <div class="la-names">
+            <span>Initialization</span>
+            <span>Condition</span>
+            <span>Update</span>
+          </div>
+        </div>
+
+        <div class="code-block">
+          <div class="cb-bar"><span class="cb-dot r"></span><span class="cb-dot y"></span><span class="cb-dot g"></span><span class="cb-name">main.js</span></div>
+          <pre><code><span class="t-kw">for</span> (<span class="t-kw">let</span> step = <span class="t-num">1</span>; step <= <span class="t-num">3</span>; step++) {
+  console.<span class="t-fn">log</span>(<span class="t-str">"Processing batch: "</span> + step);
+}
+<span class="t-comment">// Output:</span>
+<span class="t-comment">// Processing batch: 1</span>
+<span class="t-comment">// Processing batch: 2</span>
+<span class="t-comment">// Processing batch: 3</span></code></pre>
+        </div>
+
+        <div class="callout warn-callout">
+          <span>⚠️</span> Variables created inside a loop <code>{ }</code> are <strong>local</strong> — they cannot be accessed from outside the brackets.
+        </div>
+
+        <a href="practice.html" class="lc-practice-btn">Try in Lab →</a>
+      </div>
+    </div>
+
+    <div class="lesson-card">
+      <div class="lc-header">
+        <div class="lc-meta"><span class="lc-num">03</span><span class="lc-tag t-js">JS</span><span class="lc-chapter">Ch. 23</span></div>
+        <h3>Functions — Reusable Code Machines</h3>
+        <span class="lc-toggle">+</span>
+      </div>
+      <div class="lc-body">
+        <div class="concept-intro">
+          <p>A <strong>function</strong> is a dedicated machine — you build it once and reuse it endlessly. Functions are <em>lazy by default</em>: they do nothing until you call them.</p>
+        </div>
+
+        <div class="code-block">
+          <div class="cb-bar"><span class="cb-dot r"></span><span class="cb-dot y"></span><span class="cb-dot g"></span><span class="cb-name">main.js</span></div>
+          <pre><code><span class="t-comment">// 1. STATIC function — same result always</span>
+<span class="t-kw">function</span> <span class="t-fn">sayHello</span>() {
+  console.<span class="t-fn">log</span>(<span class="t-str">"Hello!"</span>);
+}
+<span class="t-fn">sayHello</span>();  <span class="t-comment">// Output: Hello!</span>
+
+<span class="t-comment">// 2. DYNAMIC function — uses parameters</span>
+<span class="t-kw">function</span> <span class="t-fn">calculate</span>(num1, num2) {
+  <span class="t-kw">let</span> result = num1 + num2;
+  <span class="t-kw">return</span> result;
+}
+<span class="t-kw">let</span> output = <span class="t-fn">calculate</span>(<span class="t-num">100</span>, <span class="t-num">20</span>);
+console.<span class="t-fn">log</span>(<span class="t-str">"Total: "</span> + output); <span class="t-comment">// Total: 120</span></code></pre>
+        </div>
+
+        <div class="scope-visual">
+          <div class="sv-global">
+            <div class="sv-label">🌍 Global Scope — accessible everywhere</div>
+            <code>let name = "Bishoy";</code>
+            <div class="sv-local">
+              <div class="sv-label">🔒 Local Scope — trapped inside</div>
+              <code>function example() { let secret = 42; }</code>
+            </div>
+          </div>
+        </div>
+
+        <a href="practice.html" class="lc-practice-btn">Try in Lab →</a>
+      </div>
+    </div>
+
+    <div class="lesson-card">
+      <div class="lc-header">
+        <div class="lc-meta"><span class="lc-num">04</span><span class="lc-tag t-js">JS</span><span class="lc-chapter">Ch. 26–28</span></div>
+        <h3>Arrays — Digital Shelves</h3>
+        <span class="lc-toggle">+</span>
+      </div>
+      <div class="lc-body">
+        <div class="concept-intro">
+          <p>An <strong>array</strong> stores multiple items in one variable — like a digital shelf with numbered slots. The first slot is always <strong>index 0</strong>, never 1.</p>
+        </div>
+
+        <div class="array-visual">
+          <div class="av-label">devices = [</div>
+          <div class="av-slots">
+            <div class="av-slot"><div class="av-idx">0</div><div class="av-val">"Laptop"</div></div>
+            <div class="av-slot"><div class="av-idx">1</div><div class="av-val">"Phone"</div></div>
+            <div class="av-slot"><div class="av-idx">2</div><div class="av-val">"Tablet"</div></div>
+          </div>
+          <div class="av-label">]</div>
+        </div>
+
+        <div class="code-block">
+          <div class="cb-bar"><span class="cb-dot r"></span><span class="cb-dot y"></span><span class="cb-dot g"></span><span class="cb-name">main.js</span></div>
+          <pre><code><span class="t-kw">let</span> devices = [<span class="t-str">"Laptop"</span>, <span class="t-str">"Phone"</span>, <span class="t-str">"Tablet"</span>];
+
+console.<span class="t-fn">log</span>(devices[<span class="t-num">0</span>]); <span class="t-comment">// Laptop</span>
+console.<span class="t-fn">log</span>(devices[<span class="t-num">1</span>]); <span class="t-comment">// Phone</span>
+
+<span class="t-comment">// Loop through all items</span>
+<span class="t-kw">for</span> (<span class="t-kw">let</span> i = <span class="t-num">0</span>; i < devices.length; i++) {
+  console.<span class="t-fn">log</span>(devices[i]);
+}
+
+<span class="t-comment">// Shorter way with for...of</span>
+<span class="t-kw">for</span> (<span class="t-kw">let</span> device <span class="t-kw">of</span> devices) {
+  console.<span class="t-fn">log</span>(device);
+}
+
+<span class="t-comment">// Filter passing grades</span>
+<span class="t-kw">let</span> grades = [<span class="t-num">40</span>, <span class="t-num">95</span>, <span class="t-num">20</span>, <span class="t-num">88</span>];
+<span class="t-kw">for</span> (<span class="t-kw">let</span> i = <span class="t-num">0</span>; i < grades.length; i++) {
+  <span class="t-kw">if</span> (grades[i] >= <span class="t-num">50</span>) {
+    console.<span class="t-fn">log</span>(<span class="t-str">"Passed: "</span> + grades[i]);
+  }
+}</code></pre>
+        </div>
+
+        <a href="practice.html" class="lc-practice-btn">Try in Lab →</a>
+      </div>
+    </div>
+
+  </div><!-- end js tab -->
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand"><span class="b-bracket">{</span>BM<span class="b-bracket">}</span></div>
+      <p>Crafted by <strong>Bishoy Milad</strong> — Web Developer &amp; Programming Instructor</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="practice.html">Lab</a>
+      </div>
+      <p class="footer-copy">© 2026 Bishoy Milad. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

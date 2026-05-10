@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Practice Lab | Bishoy Milad</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+<base target="_blank">
+</head>
+<body class="lab-pg">
+
+  <nav id="mainNav">
+    <a href="index.html" class="nav-brand"><span class="b-bracket">{</span>BM<span class="b-bracket">}</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nl">Home</a></li>
+      <li><a href="lessons.html" class="nl">Lessons</a></li>
+      <li><a href="practice.html" class="nl active">Lab</a></li>
+    </ul>
+    <div class="nav-status"><span class="status-dot"></span> Online</div>
+  </nav>
+
+  <!-- LAB MODES -->
+  <div class="lab-topbar">
+    <div class="lab-modes">
+      <button class="lm-btn active" id="btnSingle">⚡ Single Language</button>
+      <button class="lm-btn" id="btnProject">🛠️ Full Project (HTML + CSS + JS)</button>
+    </div>
+    <div class="lab-title-area">
+      <span class="sec-label">// Code Lab</span>
+      <span class="lab-subtitle">Write. Run. See.</span>
+    </div>
+  </div>
+
+  <!-- ══════════════ SINGLE MODE ══════════════ -->
+  <div class="lab-wrap" id="singleMode">
+    <div class="lab-left">
+
+      <!-- Language Selector -->
+      <div class="lang-selector">
+        <button class="ls-btn active" data-lang="html">🏗️ HTML</button>
+        <button class="ls-btn" data-lang="css">🎨 CSS</button>
+        <button class="ls-btn" data-lang="js">⚡ JavaScript</button>
+      </div>
+
+      <!-- Editor -->
+      <div class="editor-box">
+        <div class="eb-bar">
+          <div class="eb-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
+          <div class="eb-filename" id="singleFilename">index.html</div>
+          <div class="eb-actions">
+            <button class="eb-btn" id="btnClearSingle" title="Clear">🗑 Clear</button>
+            <button class="eb-btn eb-run" id="btnRunSingle">▶ Run</button>
+          </div>
+        </div>
+        <div class="editor-area">
+          <div class="line-nums" id="singleLines">1</div>
+          <textarea id="singleEditor" class="code-textarea" spellcheck="false" placeholder="// Write your code here..."></textarea>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="lab-right">
+      <div class="preview-box">
+        <div class="pb-bar">
+          <span>📤 Live Preview</span>
+          <button class="eb-btn" id="btnClearPreviewSingle">✕ Clear</button>
+        </div>
+        <iframe id="singlePreview" class="preview-frame"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ PROJECT MODE ══════════════ -->
+  <div class="lab-wrap hidden" id="projectMode">
+
+    <div class="project-editors">
+
+      <!-- HTML Editor -->
+      <div class="pe-section">
+        <div class="editor-box">
+          <div class="eb-bar">
+            <div class="eb-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
+            <div class="eb-filename t-html-color">index.html</div>
+          </div>
+          <div class="editor-area">
+            <div class="line-nums" id="htmlLines">1</div>
+            <textarea id="htmlEditor" class="code-textarea" spellcheck="false" placeholder="&lt;!-- Write your HTML here --&gt;"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- CSS Editor -->
+      <div class="pe-section">
+        <div class="editor-box">
+          <div class="eb-bar">
+            <div class="eb-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
+            <div class="eb-filename t-css-color">style.css</div>
+          </div>
+          <div class="editor-area">
+            <div class="line-nums" id="cssLines">1</div>
+            <textarea id="cssEditor" class="code-textarea" spellcheck="false" placeholder="/* Write your CSS here */"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- JS Editor -->
+      <div class="pe-section">
+        <div class="editor-box">
+          <div class="eb-bar">
+            <div class="eb-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
+            <div class="eb-filename t-js-color">script.js</div>
+          </div>
+          <div class="editor-area">
+            <div class="line-nums" id="jsLines">1</div>
+            <textarea id="jsEditor" class="code-textarea" spellcheck="false" placeholder="// Write your JavaScript here"></textarea>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Project actions + preview -->
+    <div class="project-right">
+      <div class="project-actions">
+        <button class="eb-btn eb-run" id="btnRunProject">▶ Run Project</button>
+        <button class="eb-btn" id="btnClearProject">🗑 Clear All</button>
+        <button class="eb-btn" id="btnLoadTemplate">📄 Load Example</button>
+      </div>
+      <div class="preview-box" style="height:100%">
+        <div class="pb-bar">
+          <span>🌐 Live Result</span>
+          <button class="eb-btn" id="btnClearPreviewProject">✕ Reset</button>
+        </div>
+        <iframe id="projectPreview" class="preview-frame" style="height:calc(100% - 42px)"></iframe>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- JS CONSOLE OUTPUT -->
+  <div class="console-box" id="consoleBox">
+    <div class="con-bar">
+      <span>📟 Console Output</span>
+      <button class="eb-btn" id="btnClearConsole">Clear</button>
+    </div>
+    <div class="con-output" id="consoleOutput">
+      <div class="con-placeholder">console.log() output appears here...</div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand"><span class="b-bracket">{</span>BM<span class="b-bracket">}</span></div>
+      <p>Crafted by <strong>Bishoy Milad</strong> — Web Developer &amp; Programming Instructor</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="practice.html">Lab</a>
+      </div>
+      <p class="footer-copy">© 2026 Bishoy Milad. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

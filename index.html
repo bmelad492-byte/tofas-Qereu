@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bishoy Milad | Web Dev Course</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- NAV -->
+  <nav id="mainNav">
+    <a href="index.html" class="nav-brand">
+      <span class="b-bracket">{</span>BM<span class="b-bracket">}</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nl active">Home</a></li>
+      <li><a href="lessons.html" class="nl">Lessons</a></li>
+      <li><a href="practice.html" class="nl">Lab</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span> Online
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+
+    <div class="hero-left fade-up" style="--fd:.0s">
+      <div class="eyebrow">
+        <span class="ey-line"></span>
+        Programming &amp; AI — Secondary Level
+      </div>
+
+      <h1 class="hero-h1">
+        <span class="h1-row">Learn</span>
+        <span class="h1-row h1-accent">to Code</span>
+        <span class="h1-row h1-outline">with Bishoy</span>
+      </h1>
+
+      <p class="hero-p">
+        Master <strong>HTML · CSS · JavaScript</strong> through a creative, visual curriculum built for real understanding — not just memorization.
+      </p>
+
+      <div class="hero-cta">
+        <a href="lessons.html" class="cta-main">Start Learning →</a>
+        <a href="practice.html" class="cta-ghost">Open Lab ⚡</a>
+      </div>
+
+      <div class="lang-chips">
+        <div class="chip c-html">HTML5</div>
+        <div class="chip c-css">CSS3</div>
+        <div class="chip c-js">JavaScript</div>
+        <div class="chip c-ai">AI Basics</div>
+      </div>
+    </div>
+
+    <div class="hero-right fade-up" style="--fd:.2s">
+      <div class="instructor-card">
+        <div class="card-glow"></div>
+        <div class="ic-top">
+          <div class="ic-avatar">
+            <div class="av-ring"></div>
+            <div class="av-inner">BM</div>
+          </div>
+          <span class="ic-badge">Instructor</span>
+        </div>
+        <h3 class="ic-name">Bishoy Milad</h3>
+        <p class="ic-role">Web Developer &amp; Educator</p>
+        <div class="ic-divider"></div>
+        <div class="ic-stats">
+          <div class="ic-stat"><b>6</b><span>Chapters</span></div>
+          <div class="ic-stat"><b>28+</b><span>Lessons</span></div>
+          <div class="ic-stat"><b>∞</b><span>Practice</span></div>
+        </div>
+        <blockquote class="ic-quote">"Code is the language of the future — and you're already speaking it."</blockquote>
+      </div>
+
+      <div class="float-snip fs1"><span class="t-tag">&lt;h1&gt;</span>Hello World<span class="t-tag">&lt;/h1&gt;</span></div>
+      <div class="float-snip fs2"><span class="t-prop">color</span>: <span class="t-val">#6c63ff</span>;</div>
+      <div class="float-snip fs3"><span class="t-kw">function</span> <span class="t-fn">learn</span>() { }</div>
+    </div>
+  </section>
+
+  <!-- CHAPTERS -->
+  <section class="chapters">
+    <div class="sec-label">// Course Chapters</div>
+    <h2 class="sec-title">What's Inside the Notebook</h2>
+    <p class="sec-sub">Everything extracted from the course material — structured creatively for you.</p>
+
+    <div class="chapters-grid">
+
+      <div class="ch-card ch-html">
+        <div class="ch-num">Ch. 18</div>
+        <div class="ch-icon">🏗️</div>
+        <h3>HTML [1]</h3>
+        <ul class="ch-list">
+          <li>Web concepts &amp; how pages work</li>
+          <li>Tags: headings, paragraphs, br</li>
+          <li>Lists: ul, ol, li</li>
+          <li>Images &amp; alt text</li>
+          <li>Comments in HTML</li>
+        </ul>
+        <a href="lessons.html#html" class="ch-btn">Learn →</a>
+      </div>
+
+      <div class="ch-card ch-css">
+        <div class="ch-num">Ch. 19</div>
+        <div class="ch-icon">🎨</div>
+        <h3>CSS [1]</h3>
+        <ul class="ch-list">
+          <li>CSS definition &amp; purpose</li>
+          <li>Selector, property, value</li>
+          <li>Text &amp; background colors</li>
+          <li>Font-size &amp; font-weight</li>
+          <li>Classes &amp; code comments</li>
+        </ul>
+        <a href="lessons.html#css" class="ch-btn">Style →</a>
+      </div>
+
+      <div class="ch-card ch-js">
+        <div class="ch-num">Ch. 21</div>
+        <div class="ch-icon">🧠</div>
+        <h3>Conditions</h3>
+        <ul class="ch-list">
+          <li>Decision making concept</li>
+          <li>if / else if / else</li>
+          <li>Comparison operators</li>
+          <li>Variable scope</li>
+          <li>Nested conditions</li>
+        </ul>
+        <a href="lessons.html#js" class="ch-btn">Think →</a>
+      </div>
+
+      <div class="ch-card ch-js">
+        <div class="ch-num">Ch. 22</div>
+        <div class="ch-icon">🔁</div>
+        <h3>Loops</h3>
+        <ul class="ch-list">
+          <li>for loop structure</li>
+          <li>Nested loops</li>
+          <li>+= and != operators</li>
+          <li>Loop variable scope</li>
+        </ul>
+        <a href="lessons.html#js" class="ch-btn">Loop →</a>
+      </div>
+
+      <div class="ch-card ch-js">
+        <div class="ch-num">Ch. 23</div>
+        <div class="ch-icon">⚙️</div>
+        <h3>Functions</h3>
+        <ul class="ch-list">
+          <li>Reusable code modules</li>
+          <li>Static vs dynamic functions</li>
+          <li>Parameters &amp; return</li>
+          <li>Local &amp; global scope</li>
+        </ul>
+        <a href="lessons.html#js" class="ch-btn">Build →</a>
+      </div>
+
+      <div class="ch-card ch-js">
+        <div class="ch-num">Ch. 26–28</div>
+        <div class="ch-icon">📦</div>
+        <h3>Arrays</h3>
+        <ul class="ch-list">
+          <li>Array concept &amp; index rule</li>
+          <li>.length property</li>
+          <li>Iterating with loops</li>
+          <li>Filtering elements</li>
+          <li>for...of loop</li>
+        </ul>
+        <a href="lessons.html#js" class="ch-btn">Collect →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how">
+    <div class="sec-label">// The Method</div>
+    <h2 class="sec-title">Read. Code. Ship.</h2>
+    <div class="how-steps">
+      <div class="how-step">
+        <div class="how-num">01</div>
+        <h4>Study the Lesson</h4>
+        <p>Every concept from the notebook explained visually — with analogies that actually make sense.</p>
+      </div>
+      <div class="how-arrow">→</div>
+      <div class="how-step">
+        <div class="how-num">02</div>
+        <h4>Write Real Code</h4>
+        <p>Open the Lab. Pick HTML, CSS, or JS. Write, run, and see results live — no setup needed.</p>
+      </div>
+      <div class="how-arrow">→</div>
+      <div class="how-step">
+        <div class="how-num">03</div>
+        <h4>Build Projects</h4>
+        <p>Combine all three languages in one project. Write HTML → Style with CSS → Add JS logic.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand"><span class="b-bracket">{</span>BM<span class="b-bracket">}</span></div>
+      <p>Crafted by <strong>Bishoy Milad</strong> — Web Developer &amp; Programming Instructor</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="lessons.html">Lessons</a>
+        <a href="practice.html">Lab</a>
+      </div>
+      <p class="footer-copy">© 2026 Bishoy Milad. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
